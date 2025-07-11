@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  email: MyString
+  password_digest: MyString
+  date_of_birth: 2025-07-11
+  role: MyString
+  organization_id: 1
+  parental_consent: false
+
+two:
+  name: MyString
+  email: MyString
+  password_digest: MyString
+  date_of_birth: 2025-07-11
+  role: MyString
+  organization_id: 1
+  parental_consent: false
